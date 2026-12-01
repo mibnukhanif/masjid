@@ -162,6 +162,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 // Pengeluaran: Rp 98.750.000
 // Saldo Akhir: Rp 26.750.000
 export const INITIAL_TRANSACTIONS: TransactionItem[] = [
+const STORAGE_KEY_TX = 'masjid_al_ikhlas_transactions_v2';  
   {
     id: 'tx-1',
     date: '07 Mar 2025',
