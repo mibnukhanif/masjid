@@ -235,7 +235,7 @@ export const INITIAL_TRANSACTIONS: TransactionItem[] = [
     donorOrNote: 'Sekretariat DKM',
   },
   {
-    id: 'tx-8',
+    id: 'tx-9',
     date: '02 Mar 2025',
     title: 'Semen, Herbel, Pasir',
     category: 'Operasional Masjid',
