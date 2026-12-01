@@ -39,7 +39,7 @@ type ActiveModal =
   | { kind: 'location'; tab: 'lokasi' | 'kontak' }
   | { kind: 'search' };
 
-const STORAGE_KEY_TX = 'masjid_al_ikhlas_transactions_v1';
+const STORAGE_KEY_TX = 'masjid_al_ikhlas_transactions_v2';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<NavSectionId>('beranda');
