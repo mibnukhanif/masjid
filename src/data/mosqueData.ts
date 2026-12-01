@@ -234,6 +234,15 @@ export const INITIAL_TRANSACTIONS: TransactionItem[] = [
     amount: 16500000,
     donorOrNote: 'Sekretariat DKM',
   },
+  {
+    id: 'tx-8',
+    date: '02 Mar 2025',
+    title: 'Semen, Herbel, Pasir',
+    category: 'Operasional Masjid',
+    type: 'pengeluaran',
+    amount: 10000000,
+    donorOrNote: 'Sekretariat DKM',
+  },
 ];
 
 export const JAKARTA_PRAYER_TIMES: PrayerTime[] = [
