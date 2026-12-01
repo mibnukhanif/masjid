@@ -1,0 +1,6 @@
+{
+  "name": "Masjid Al-Ikhlas",
+  "description": "Website resmi Masjid Al-Ikhlas — pusat ibadah, dakwah, pendidikan Islam, jadwal sholat, dokumentasi kegiatan, transparansi laporan keuangan, dan layanan infaq online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
